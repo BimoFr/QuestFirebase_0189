@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "903170010891",
+    "project_id": "pertemuan14-9e2d2",
+    "storage_bucket": "pertemuan14-9e2d2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:903170010891:android:c5712764d7cbb1ca39fc0e",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan14"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDputoqHDiqw2i4T6MDnaOa_gitcatwMC0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
